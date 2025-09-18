@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page de Producto</title>
+    <link rel="stylesheet" href="etilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">MiProducto</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#caracteristicas">Características</a></li>
+                <li><a href="#formulario">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1>El Futuro en tus Manos</h1>
+            <p>Descubre la nueva forma de interactuar con la tecnología.</p>
+            <a href="#formulario" class="boton-principal">Más Información</a>
+        </section>
+
+        <section id="caracteristicas" class="caracteristicas">
+            <h2>Características Principales</h2>
+            <div class="tarjeta">
+                <div class="icono">🔋</div>
+                <h3>Batería de Larga Duración</h3>
+                <p>Usa tu dispositivo todo el día sin preocuparte por la carga.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="icono">✨</div>
+                <h3>Diseño Elegante</h3>
+                <p>Un acabado premium que se siente y se ve increíble.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="icono">⚡</div>
+                <h3>Rendimiento Veloz</h3>
+                <p>Multitarea sin interrupciones con nuestro procesador de última generación.</p>
+            </div>
+        </section>
+
+        <section id="formulario" class="contacto">
+            <h2>Únete a la Revolución</h2>
+            <form>
+                <div class="campo-grupo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MiProducto. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
